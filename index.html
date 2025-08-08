@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Conversor de Moedas</h1>
+
+    <div class="caixa">
+        <label for="valor">Valor:</label>
+        <input type="number" id="valor" placeholder="Informe o valor que será convertido!">
+
+        <label for="moeda_da_convercao">Valor:</label>
+        <input type="number" id="converter" placeholder="Valor moeda">
+
+        <label for="moeda-origem">De:</label>
+        <select id="moeda-origem">
+            <option value="Real">Real (BRL)</option>
+            <option value="Dólar">Dólar (USD)</option>
+            <option value="Euro">Euro (EUR)</option>
+        </select>
+
+        <label for="moeda-destino">Para:</label>
+        <select id="moeda-destino">
+            <option value="Real">Euro (USD)</option>
+            <option value="Real">Dólar (BRL)</option>
+            <option value="Real">Real (EUR)</option>
+        </select>
+
+        <button onclick="converterMoeda()">Converter</button>
+        <p id="resultado"></p>
+
+        <script src="script"></script>
+</body>
+</html>

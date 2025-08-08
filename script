@@ -1,0 +1,16 @@
+function converterMoeda() {
+    const valorInput = document.getElementById('valor');
+    const taxaInput = document.getElementById('converter');
+    const moedaOrigemSelect = document.getElementById('moeda-origem');
+    const moedaDestinoSelect = document.getElementById('moeda-destino');
+    const resultadoParagrafo = document.getElementById('resultado');
+
+    const valor = parseFloat(valorInput.value);
+    const taxa = parseFloat(taxaInput.value);
+    const moedaOrigem = moedaOrigemSelect.value;
+    const moedaDestino = moedaDestinoSelect.value;
+
+    const valorConvertido = valor * taxa;
+
+    resultadoParagrafo.textContent = `${moedaOrigem} para ${moedaDestino}: ${valorConvertido.toFixed(2)}`;
+}
